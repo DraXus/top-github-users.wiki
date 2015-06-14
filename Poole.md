@@ -1,17 +1,8 @@
-# Usuarios de GitHub más activos ([http://git.io/grx-top-gh](http://git.io/grx-top-gh))
+# Top GitHub Users
 
-Cuenta las contribuciones a los repos públicos (issues, pull requests y commits de repos públicos) en GitHub.com desde  **Sat, 14 Jun 2014 17:13:20 GMT** hasta **Sun, 14 Jun 2015 17:13:20 GMT**.
+This ranking only takes into account the contributions to public repositories (issues, pull requests and commits) of GitHub.com from  **Sat, 14 Jun 2014 17:55:33 GMT** to **Sun, 14 Jun 2015 17:55:33 GMT**.
 
-Si llega a 1000, lo cortamos ahí. Por lo pronto no hay peligro. Sorting algo in pseudocode:
-
-```coffeescript
-githubUsers
-  .filter((user) -> user.followers > 1)
-  .sortBy('contributions')
-  .slice(0, 256)
-```
-
-Hecho usando el API de GitHub.com ([datos en otro directorio](https://github.com/JJ/top-github-users-data/tree/master/data), [script](https://github.com/JJ/top-github-users)) adaptado de [@paulmillr](https://github.com/paulmillr) con contribuciones de [@lifesinger](https://github.com/lifesinger) y adaptación de [JJ](http://jj.github.io). Actualizado de vez en cuando.
+Get the script [here](https://github.com/DraXus/top-github-users). Original code by @paulmillr, @lifesinger and @JJ.
 
 <table cellspacing="0"><thead>
 <th scope="col">#</th>
